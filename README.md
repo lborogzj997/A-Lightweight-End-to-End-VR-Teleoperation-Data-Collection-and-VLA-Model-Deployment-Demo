@@ -44,13 +44,13 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
   </tr>
 
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <h4>🤖 Stack cups (always use two green cups as the base)</h4>
       <video src="https://github.com/user-attachments/assets/81f5cf1b-6629-4d63-b849-6b43d33c7934" controls width="100%"></video>
       <br>
       <em>Autonomous closed-loop execution.</em>
     </td>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <h4>🤖 Open Palm, Sweet Reward (Dispenses candy only when an open hand is detected)</h4>
       <video src="https://github.com/user-attachments/assets/9b941a49-ef0a-47e7-8336-899963322102"controls width="100%"></video>
       <br>
