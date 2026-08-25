@@ -56,5 +56,14 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
       <br>
       <em>Autonomous closed-loop execution.</em>
   </tr>
+
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>🤖 No Tea, No Pour (Pours only when tea is in the pot)</h4>
+      <video src="https://github.com/user-attachments/assets/de633dc3-6b98-47e5-beb4-4c2819de2a71" controls width="100%"></video>
+      <br>
+      <em>Autonomous closed-loop execution.</em>
+    </td>
+  </tr>
   
 </table>
