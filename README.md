@@ -68,7 +68,7 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
 
     <!-- Row 3: VR Teleop Demo -->
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <h4>🖥️  VR teleop with ipe dexterous hand (Teleoperation)</h4>
       <video src="https://github.com/user-attachments/assets/466b5b3f-fb6b-44b4-b460-32eab130e0b3" controls width="100%"></video>
       <br>
