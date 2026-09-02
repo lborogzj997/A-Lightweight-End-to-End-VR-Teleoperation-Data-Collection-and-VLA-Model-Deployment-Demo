@@ -78,7 +78,7 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
       <h4>Scoop Coffee Powder into Cup</h4>
       <video src="https://github.com/user-attachments/assets/ba694849-5d62-4717-ab1f-89af529b281c" controls width="100%"></video>
       <br>
-      <em>utonomous closed-loop execution. </em>
+      <em>Autonomous closed-loop execution. </em>
     </td>
   </tr>
   
