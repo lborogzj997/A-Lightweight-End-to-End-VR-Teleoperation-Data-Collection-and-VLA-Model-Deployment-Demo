@@ -74,6 +74,12 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
       <br>
       <em>Teleoperation </em>
     </td>
+        <td width="50%" align="center" valign="top">
+      <h4>Scoop Coffee Powder into Cup</h4>
+      <video src="https://github.com/user-attachments/assets/ba694849-5d62-4717-ab1f-89af529b281c" controls width="100%"></video>
+      <br>
+      <em>utonomous closed-loop execution. </em>
+    </td>
   </tr>
   
 </table>
