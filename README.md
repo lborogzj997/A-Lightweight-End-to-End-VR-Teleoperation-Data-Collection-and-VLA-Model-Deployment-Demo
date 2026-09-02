@@ -86,6 +86,13 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
 
 
 
+
+
+
+
+
+
+
 ## Demos & Interface
 
 ### 🎮 Teleoperation
@@ -99,19 +106,19 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
       <em>Self-developed Unity VR interface for robot teleoperation.</em>
     </td>
 
-```
+
 <td width="50%" align="center" valign="top">
   <h4>🖥️ VR Teleoperation with ipe Dexterous Hand</h4>
   <video src="https://github.com/user-attachments/assets/466b5b3f-fb6b-44b4-b460-32eab130e0b3" controls width="100%"></video>
   <br>
   <em>Real-time VR teleoperation with a dexterous hand.</em>
 </td>
-```
+
 
   </tr>
 </table>
 
----
+
 
 ### 🤖 Single-Arm Demos
 
@@ -124,14 +131,13 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
       <em>Autonomous closed-loop manipulation with ACT.</em>
     </td>
 
-```
 <td width="50%" align="center" valign="top">
   <h4>Clean Up the Desk</h4>
   <video src="https://github.com/user-attachments/assets/37463f66-bac5-41e2-9261-6ca977a9c7ed" controls width="100%"></video>
   <br>
   <em>Put the tape and pen into the box autonomously.</em>
 </td>
-```
+
 
   </tr>
 
@@ -143,14 +149,14 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
       <em>Always use two green cups as the base.</em>
     </td>
 
-```
+
 <td width="50%" align="center" valign="top">
   <h4>Open Palm, Sweet Reward</h4>
   <video src="https://github.com/user-attachments/assets/9b941a49-ef0a-47e7-8336-899963322102" controls width="100%"></video>
   <br>
   <em>Dispenses candy only when an open hand is detected.</em>
 </td>
-```
+
 
   </tr>
 
@@ -162,11 +168,11 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
       <em>Pours only when tea is detected in the pot.</em>
     </td>
 
-```
+
 <td width="50%" align="center" valign="top">
   &nbsp;
 </td>
-```
+
 
   </tr>
 </table>
@@ -184,11 +190,11 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
       <em>Dual-arm manipulation for scooping coffee powder into a cup.</em>
     </td>
 
-```
+
 <td width="50%" align="center" valign="top">
   &nbsp;
 </td>
-```
+
 
   </tr>
 </table>
