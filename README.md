@@ -1,4 +1,4 @@
-# 🤖 Dual-Arm VR Teleoperation & VLA Pipeline
+# 🤖 Dual/Single-Arm/ VR Teleoperation & VLA Pipeline
 
 > **Full-stack dual-arm VR teleoperation, data collection, and VLA deployment pipeline powered by [LeRobot](https://github.com/huggingface/lerobot).**
 
