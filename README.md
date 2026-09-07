@@ -96,6 +96,19 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
 
 
   </tr>
+
+
+   </tr>
+
+
+<tr>
+  <td width="50%" align="center" valign="top">
+    <h4>6-DoF Arm: Red Cylinder Pick & Place</h4>
+    <video src="https://github.com/user-attachments/assets/d214b1cd-b3a3-4877-8ae6-b0b47ba99d10" controls width="100%"></video>
+    <br>
+    <em>Highly reliable single-arm grasping of a red cylinder, achieving near-100% success over repeated trials.</em>
+  </td>
+  
 </table>
 
 ---
