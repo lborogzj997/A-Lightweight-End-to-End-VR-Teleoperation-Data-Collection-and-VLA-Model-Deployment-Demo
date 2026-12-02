@@ -111,7 +111,7 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
 
 <td width="50%" align="center" valign="top">
     <h4>ACT-Based Beverage Delivery</h4>
-    <video src="https://github.com/user-attachments/assets/fd6a1cdc-e5a9-462d-905a-59a0906311b1" controls width="100%"></video>
+    <video src="https://github.com/user-attachments/assets/3f5cccb7-eb21-44f7-b672-502d64a7ff1c" controls width="100%"></video>
     <br>
     <em>Autonomous beverage grasping and delivery powered by the ACT policy.</em>
   </td>
