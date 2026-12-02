@@ -108,6 +108,13 @@ This project is a hands-on exploration of **Vision-Language-Action (VLA)** archi
     <br>
     <em>Highly reliable single-arm grasping of a red cylinder, achieving near-100% success over repeated trials.</em>
   </td>
+
+<td width="50%" align="center" valign="top">
+    <h4>ACT-Based Beverage Delivery</h4>
+    <video src="https://github.com/user-attachments/assets/fd6a1cdc-e5a9-462d-905a-59a0906311b1" controls width="100%"></video>
+    <br>
+    <em>Autonomous beverage grasping and delivery powered by the ACT policy.</em>
+  </td>
   
 </table>
 
